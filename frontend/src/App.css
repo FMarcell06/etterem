@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-image: url('/backgroundImage.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(145, 118, 113, 0.75);
+    padding: 10px;
+    width: 100%;
+    gap: 5px;
+    color: white;
+}
+
+.form{
+    display: flex;
+    height: 35px;
+    margin: 20px 20px 20px auto;
+}
+
+.search{
+    border: none;
+    height: 35px;
+    width: 30px;
+    background-color: white;
+    color: rgb(171, 171, 171);
+}
+
+.text{
+    color: white;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+    gap: 10px;
+    min-height: 60vh;
+    padding: 10px;
+}
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(230, 230, 230, 0.75);
+    max-width: 400px;
+    min-width: 200px;
+    height: 500px;
+    padding: 15px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.kep{
+    min-height: 200px;
+    max-height: 200px;
+    min-width: 200px;
+    max-width: 200px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    margin: 0 auto;
+    border: 3px solid rgba(145, 118, 113);
+}
+
+.title{
+    color: rgb(96, 83, 81)
+}
+
+.descr{
+    color: rgba(145, 118, 113);
+    text-indent: 15px;
+}
+
+.foods{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 80%;
+    gap: 10px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.food{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 200px;
+    height: 300px;
+    background-color: rgba(230, 230, 230, 0.75);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.foodKep{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 3px solid rgba(145, 118, 113);
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(145, 118, 113, 0.75);
+    padding: 10px;
+    width: 100%;
+    gap: 5px;
+    margin-top: auto;
+    color: white;
+}
